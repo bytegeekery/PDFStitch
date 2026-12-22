@@ -1,0 +1,27 @@
+{
+  "name": "pdfstitch",
+  "version": "1.0.0",
+  "description": "Combine PDF documents, reorder files and extract page ranges offline.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "keywords": [],
+  "author": "byteGeekery",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@neutralinojs/lib": "6.11.0",
+    "@neutralinojs/neu": "11.8.0",
+    "esbuild": "0.28.2",
+    "pdf-lib": "1.17.1"
+  },
+  "app": {
+    "id": "PDFStitch",
+    "name": "PDF Stitch",
+    "color": "#a43b44",
+    "bright": "#ffb5ae",
+    "tint": "#fae8e7",
+    "description": "Combine PDF documents, reorder files and extract page ranges offline."
+  },
+  "private": true
+}

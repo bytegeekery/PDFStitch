@@ -1,0 +1,5 @@
+Drop one or more PDFs or use Choose PDFs. Drag a row or use the arrows to set the order. Leave a range blank for the entire document, or type page numbers such as 2, 4-6. The output follows the order you enter.
+
+Choose an output name. Desktop saves inside a new PDF Stitch folder at the destination you choose. The browser edition downloads a new file. Original PDFs are unchanged.
+
+Use ordinary, unlocked documents. The app copies pages. It cannot preserve digital signatures, outlines or interactive form behavior. Flatten important forms first and check the result. Only open documents from sources you trust. Limits are 100 files, 150 MB in total and 3,000 output pages. Memory limits may be lower.

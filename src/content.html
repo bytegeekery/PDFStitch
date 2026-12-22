@@ -1,0 +1,19 @@
+<section>
+<div class="bar"><h2>Documents <span class="badge" id="qty">0</span></h2><div class="actions" id="actions" hidden><button id="clear" class="flat">Clear all</button><button id="add"><i data-i="plus"></i>Add files</button></div></div>
+<div id="empty"><img src="ARTDATA" alt=""><h2 id="headline">Drop PDFs here</h2><p id="subtitle">Put your pages together in the right order.</p><button id="browse" class="primary"><i data-i="folder"></i>Choose PDFs</button><small id="limit">Up to 100 PDFs · 150 MB total</small></div>
+<input id="files" type="file" hidden multiple>
+<div class="panel list" id="list" hidden></div><p id="summary" role="status"></p>
+<div id="report" role="status"></div>
+<div id="drop" hidden>Drop files to add them</div>
+</section>
+<aside>
+<div class="bar"><h2>Merge settings</h2><button id="reset" class="icon" title="Reset output settings"><i data-i="reset"></i></button></div>
+<div class="part"><label>Output file name<input type="text" id="filename" value="Combined.pdf" maxlength="120"></label>
+<div class="example"><small>Output preview</small><b id="sample"></b></div>
+<p class="hint">Drag documents into order or use the arrows. Each row shows the pages to include.</p></div>
+<div class="part">
+<div class="row"><span class="muted">Documents</span><b id="docs">0</b></div>
+<div class="row"><span class="muted">Selected pages</span><b id="pages">0</b></div>
+<div class="row"><span class="muted">Input size</span><b id="size">0 B</b></div></div>
+<div class="part"><button id="save" class="primary"><i data-i="save"></i><span id="saveLabel">Merge and save</span></button><p class="hint center" id="destination"></p></div>
+</aside>
